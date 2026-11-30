@@ -1,2 +1,1 @@
-# talle---modelacion---simulacion-
-Recuperación de cobertura arbórea mediante cercas vivas en la vereda botana corregimiento de catambuco del municipio de Pasto: comparación de dos estrategias de focalización con un modelo basado en agentes.
+https://colab.research.google.com/drive/1WciWzYB5VJki6tqlVYVwcwTt66_ZNRNE#scrollTo=c75glhnGpwGN
